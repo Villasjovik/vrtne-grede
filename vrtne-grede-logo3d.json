@@ -1,0 +1,9 @@
+{
+  "svgPath": "vrtne-grede.svg",
+  "svgFilename": "vrtne-grede.svg",
+  "brandColor": "#f2ede4",
+  "tone": "neutral",
+  "motion": "float-spin",
+  "rotateSpeed": 0.3,
+  "source": "https://www.vrtnegrede.si/p/store/scss/elements/vrtne-grede-d.png"
+}
